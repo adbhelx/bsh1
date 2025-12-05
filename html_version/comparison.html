@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مقارنة النسختين - موقع مجموعة صالح الرياشي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: #f3f4f6;
+            padding: 20px;
+        }
+
+        .header {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            color: #16a34a;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #6b7280;
+            font-size: 1.1rem;
+        }
+
+        .comparison-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .version-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .version-header {
+            background: #16a34a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .version-header h2 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .version-header p {
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+
+        .iframe-container {
+            width: 100%;
+            height: 600px;
+            border: none;
+            background: white;
+        }
+
+        .controls {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            margin: 0 10px;
+            background: #16a34a;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: #15803d;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: #0284c7;
+        }
+
+        .btn-secondary:hover {
+            background: #0369a1;
+        }
+
+        .info-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .info-box h3 {
+            color: #92400e;
+            margin-bottom: 10px;
+        }
+
+        .info-box ul {
+            list-style-position: inside;
+            color: #92400e;
+            line-height: 1.8;
+        }
+
+        .checklist {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .checklist h2 {
+            color: #1f2937;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        .check-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: #f9fafb;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .check-icon {
+            width: 30px;
+            height: 30px;
+            background: #16a34a;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-weight: bold;
+        }
+
+        @media (max-width: 1024px) {
+            .comparison-container {
+                grid-template-columns: 1fr;
+            }
+
+            .iframe-container {
+                height: 500px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>مقارنة النسختين</h1>
+        <p>موقع مجموعة صالح الرياشي للتجارة والاستثمار</p>
+    </div>
+
+    <div class="info-box">
+        <h3>معلومات المقارنة:</h3>
+        <ul>
+            <li>تم إنشاء نسخة HTML/CSS/JS كاملة من الموقع الأصلي</li>
+            <li>تم استخدام نفس الألوان والتصميم والبنية</li>
+            <li>جميع الصور تم تنزيلها من المستودع الأصلي</li>
+            <li>جميع التفاعلات والرسوم المتحركة تم تطبيقها</li>
+        </ul>
+    </div>
+
+    <div class="comparison-container">
+        <div class="version-card">
+            <div class="version-header">
+                <h2>النسخة المنشأة</h2>
+                <p>النسخة الجديدة المطورة</p>
+            </div>
+            <iframe src="index.html" class="iframe-container"></iframe>
+        </div>
+
+        <div class="version-card">
+            <div class="version-header" style="background: #0284c7;">
+                <h2>المرجع الأصلي</h2>
+                <p>للمقارنة البصرية</p>
+            </div>
+            <div style="padding: 20px; text-align: center; color: #6b7280;">
+                <p>يمكنك فتح المستودع الأصلي للمقارنة:</p>
+                <a href="https://github.com/adbhelx/bsh" target="_blank" class="btn" style="margin-top: 20px;">
+                    فتح المستودع الأصلي
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="checklist">
+        <h2>قائمة التحقق من التطابق:</h2>
+        
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>التصميم العام:</strong> نفس البنية والتخطيط - قسم Hero، خدمات، من نحن، معرض صور، اتصال، Footer
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>الألوان:</strong> الأخضر (#16a34a) كلون أساسي، الأزرق (#0284c7) كلون ثانوي
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>الخطوط:</strong> Cairo من Google Fonts بنفس الأوزان
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>الأيقونات:</strong> Font Awesome 6.5.1
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>الصور:</strong> جميع الصور من المستودع الأصلي (logo.jpg + IMG-20251205-WA0002 إلى WA0012)
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>التفاعل:</strong> قائمة متحركة، نظام فلترة المعرض، Lightbox للصور، نموذج اتصال
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>التجاوب:</strong> تصميم متجاوب يعمل على جميع الأجهزة
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>المحتوى:</strong> نفس النصوص العربية والبيانات (الهاتف، البريد، العنوان)
+            </div>
+        </div>
+
+        <div class="check-item">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>الأقسام:</strong> 5 خدمات رئيسية، 4 إحصائيات، معرض مع 11 صورة
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <h3 style="margin-bottom: 20px; color: #1f2937;">روابط مفيدة:</h3>
+        <a href="index.html" target="_blank" class="btn">فتح الموقع في نافذة جديدة</a>
+        <a href="https://github.com/adbhelx/bsh" target="_blank" class="btn btn-secondary">المستودع الأصلي</a>
+    </div>
+</body>
+</html>
